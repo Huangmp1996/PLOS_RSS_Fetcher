@@ -1,5 +1,29 @@
 [
   {
+    "id": "https://royalsocietypublishing.org/rsif/article/23/244/20260478/484323/Putting-the-biology-into-biomimetics-using",
+    "source_journal": "Journal of The Royal Society Interface Current Issue",
+    "title_en": "Putting the biology into biomimetics: using theoretical morphology to identify optimal odonatan wing shapes for bioinspired drone design",
+    "title_zh": "将生物学融入仿生学：利用理论形态学识别用于仿生无人机设计的最优蜻蜓目翅形",
+    "summary_zh": "仿生学是一门跨学科领域，利用生物学原理在工程中模仿被认为具有功能优势的自然设计。然而，生物体可能经历功能权衡和非功能性进化驱动，意味着自然设计未必代表最优解。蜻蜓目（蜻蜓和豆娘）的翅膀已被用于无人机飞行叶片的仿生灵感。我们检验蜻蜓目翅形在飞行指标（翅平面纵横比、面积二次矩和von Mises应力）及其权衡上是否功能最优。利用理论形态空间和适应度景观方法研究翅形与性能，我们发现许多高性能形状在自然界中缺失。较宽的差翅亚目翅基占据与较窄的束翅亚目翅膀不同的性能空间区域，后者在功能上更优。系统发育和环境解释了束翅亚目内以及差翅亚目与束翅亚目后翅之间的一些翅形变异。将无人机叶片形状投影到性能空间显示没有一个是优化的，通常模仿功能较差的差翅亚目翅膀。较窄的翅膀似乎在飞行能力指标之间的权衡中更优，表明这些形状更适合无人机机翼设计。仿生学可以从应用进化思维和理论形态空间方法中受益，以识别自然界尚未实现的最优设计。",
+    "link": "https://royalsocietypublishing.org/rsif/article/23/244/20260478/484323/Putting-the-biology-into-biomimetics-using",
+    "summary_en": "Abstract Biomimetics is an interdisciplinary field using biological principles in engineering to mimic natural designs that are assumed to be functionally advantageous. Yet, organisms probably experience functional trade-offs and non-functional evolutionary drivers, meaning natural designs may not represent optimal solutions. Odonatan (dragonfly and damselfly) wings have been used as bioinspiration for drone flight blades. We test whether odonatan wing shapes are functionally optimal for flight metrics (wing planform aspect ratio, second moment of area and von Mises stress) and the trade-off between them. Using a theoretical morphospace and an adaptive landscape approach for wing shape and performance, we find many high-performing shapes absent from nature. Wider anisopteran wing bases occupy different areas of performance space than narrower zygopteran wings, with the latter being more functionally optimal. Phylogeny and environment explain some wing shape variation within Zygoptera and between anisopteran and zygopteran hindwings. Plotting drone blade shapes onto performance space reveals none are optimal, often mimicking functionally inferior anisopteran wings. Narrower wings appear more optimal for the trade-off between flight ability metrics, indicating these shapes would be better for drone wing design. Biomimetics can benefit from applying evolutionary thinking and theoretical morphospace approaches to identify optimal designs not yet realized by nature.",
+    "relevance_score": 5,
+    "inspiration": "该研究的理论形态空间与适应度景观方法可直接迁移至宏观生态学中物种形态-功能-适应度关系的分析，例如输入物种形态测量矩阵与环境层数据，量化功能权衡与生态位分化；其系统发育信号分析路径也可用于行为或形态性状的进化保守性检验。",
+    "published": "Wed, 25 Nov 2026 00:00:00 GMT"
+  },
+  {
+    "id": "https://royalsocietypublishing.org/rsif/article/23/244/20250841/484256/Detecting-significant-assemblage-change-in-short",
+    "source_journal": "Journal of The Royal Society Interface Current Issue",
+    "title_en": "Detecting significant assemblage change in short-term episodes: a novel method for palaeoecology, palaeontology and archaeology",
+    "title_zh": "检测短期事件中显著群落变化：一种适用于古生态学、古生物学和考古学的新方法",
+    "summary_zh": "在生态学、古生态学、考古学和地质学中，研究者分析生命、人工制品和自然形成的动态时间线，以理解类群丰富度和组成的变化。验证（亚）化石记录中丰富度和组成的驱动因素需要群落变化与环境事件之间同步性的有力证据。然而，研究者常常报告史前时期群落变化与人类活动之间缺乏明确的一致性。我们将此归因于缺乏检测类群丰富度和组成短期非随机趋势的方法。现有工具需要超过三个采样窗口来检测趋势事件。然而，即使四个样本也很少能覆盖单个短期事件。我们引入一种新方法，通过仅分析事件内的三个后续采样窗口来克服这一问题。在合成数据上测试我们的方法，即使波动和信号强度相当，也显示出约10%的I类错误率和30%的II类错误率。当我们使用全新世尺度的真实花粉和木炭数据验证我们的方法时，我们识别出强烈火灾活动事件后类群丰富度和组成的趋势，证明了我们方法的实用性。我们的方法作为公开可用的软件实现，促进了跨学科在时间和空间分析中的应用。",
+    "link": "https://royalsocietypublishing.org/rsif/article/23/244/20250841/484256/Detecting-significant-assemblage-change-in-short",
+    "summary_en": "Abstract Across ecology, palaeoecology, archaeology and geology, researchers analyse dynamic timelines of life, artefacts and natural formations to understand changes in taxon richness and composition. Verification of the drivers of richness and composition from (sub)fossil records requires robust evidence of synchrony between assemblage change and environmental events. However, researchers often report a lack of clear coincidences between assemblage change and human activity in the prehistoric era. We attribute this to the lack of a method for detecting short-term, non-random trends in taxon richness and composition. Existing tools require over three sampling windows to detect trending episodes. Yet, even four samples rarely span a single short-term episode. We introduce a novel method that overcomes this issue by analysing only three subsequent sampling windows within an episode. Tests of our method on synthetic data revealed approximately 10% type I and 30% type II error rates, even when the fluctuation and signal intensities were comparable. When we verified our method using real-world pollen and charcoal data at a Holocene scale, we identified trends in taxon richness and composition immediately following episodes of intense fire activity, demonstrating the practical utility of our approach. Our method is implemented as publicly available software, facilitating its application across diverse disciplines for both temporal and spatial analyses.",
+    "relevance_score": 5,
+    "inspiration": "该方法可直接输入物种多度矩阵或群落组成时间序列，用于检测现代生态学中短期环境扰动（如火灾、极端气候）后的群落响应趋势；其统计框架也可迁移至动物行为序列的短期模式检测。",
+    "published": "Wed, 25 Nov 2026 00:00:00 GMT"
+  },
+  {
     "id": "https://journals.plos.org/ploscompbiol/feed/10.1371/journal.pcbi.1014945",
     "source_journal": "PLOS Computational Biology",
     "title_en": "Rollout models of human planning with exact action probabilities",
