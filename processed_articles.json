@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://journals.plos.org/ploscompbiol/feed/10.1371/journal.pcbi.1014996",
+    "source_journal": "PLOS Computational Biology",
+    "title_en": "Correction: FoMo: A unifying theory of visual foraging",
+    "title_zh": "更正：FoMo——视觉觅食的统一理论",
+    "summary_zh": "由Alasdair D. F. Clarke与Anna E. Hughes撰写。",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014996",
+    "summary_en": "by Alasdair D. F. Clarke, Anna E. Hughes",
+    "relevance_score": 5,
+    "inspiration": "该研究直接针对视觉觅食行为提出统一理论框架，可推进对动物觅食决策与搜索策略的行为生态学理解；其理论模型或可迁移至宏观行为轨迹数据的分析。",
+    "published": "2026-12-02T14:00:00Z"
+  },
+  {
+    "id": "https://journals.plos.org/ploscompbiol/feed/10.1371/journal.pcbi.1014983",
+    "source_journal": "PLOS Computational Biology",
+    "title_en": "Modeling echolocation as an active pursuit of information via infotaxis",
+    "title_zh": "基于infotaxis的回声定位主动信息追踪建模",
+    "summary_zh": "回声定位是一种闭环主动感知模式，动物不仅选择如何移动以获取信息，还通过塑造发出的声信号主动调节传入的感觉（回声）信息。许多模型描述了回声定位动物如何根据先前回声调整后续行为，但很少有模型明确建模它们在决定未来行动时如何对回声中的信息进行认知推理。在此，我们将最初为嗅觉搜索开发的“infotaxis”信息贪婪算法扩展到声纳传感，构建了一个在感觉不确定性（以漏报和虚警概率为特征）下搜索单个目标的回声定位智能体。通过分析和计算分析，我们表明infotaxis特有的探索-利用平衡也出现在回声定位中，并且infotaxis搜索的效率和可靠性强烈依赖于感觉信息质量。与始终将波束指向最可能目标位置的最大后验智能体相比，infotaxis智能体始终以更少的脉冲完成搜索，并且对感觉不确定性具有更强的鲁棒性。这些结果突出了信息作为理解主动感知以及在生物和工程系统中开发声纳引导自主性的强大概念。",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014983",
+    "summary_en": "by Wu-Jung Lee, John R. Buck, Peter L. Tyack Echolocation is a closed-loop active sensing modality in which animals not only choose how they move to acquire information, but also actively modulate incoming sensory (echo) information by shaping the acoustic signals they emit to probe the environment. While many models describe how echolocating animals react to prior echoes by adjusting subsequent behavior, few explicitly model how they cognitively reason about information embedded in echoes when determining future actions. Here, we extend “infotaxis,” an information-greedy algorithm originally developed for olfactory search, to sonar sensing by formulating an echolocating agent searching for a single target under sensory uncertainty characterized by probabilities of miss and false alarm. Through analytical and computational analyses, we show that the characteristic exploration-exploitation balance of infotaxis also emerges in echolocation, and that the efficiency and reliability of infotaxis search depend strongly on sensory information quality. Compared with a maximum a posteriori agent that always directs the beam to the most probable target location, the infotaxis agent consistently completes searches with fewer pings and greater robustness to sensory uncertainty. These results highlight information as a powerful concept for understanding active sensing and developing models for sonar-guided autonomy in both biological and engineered systems.",
+    "relevance_score": 5,
+    "inspiration": "该研究将infotaxis算法迁移至声纳主动感知，为动物行为学中主动搜索策略的信息论建模提供了新框架；其方法可直接输入动物的运动轨迹和声学信号数据，用于分析蝙蝠等动物的搜索效率与感觉不确定性之间的关系。",
+    "published": "2026-12-02T14:00:00Z"
+  },
+  {
+    "id": "https://royalsocietypublishing.org/rsif/article/23/245/20260513/484387/Sibling-inhibition-in-Pseudomonas-aeruginosa",
+    "source_journal": "Journal of The Royal Society Interface Current Issue",
+    "title_en": "Sibling inhibition in  Pseudomonas aeruginosa  emerges from localized nutrient depletion",
+    "title_zh": "铜绿假单胞菌中的同胞抑制源于局部营养耗竭",
+    "summary_zh": "细菌菌落展现的丰富宏观形态取决于微观环境与行为细节，但目前理解尚不充分。一个令人惊讶的例子是同胞抑制：在软琼脂水凝胶中扩散的同基因细菌菌落倾向于相互回避，并在邻近生长时形成清晰的分界线。本文以细菌病原体铜绿假单胞菌为对象，结合定量密度测量与最小生物物理模型研究该效应。结果表明，该现象不依赖于凝胶压缩、致死性抑制或群体感应依赖的细胞通讯。相反，菌落分离由生长与运动之间的动态反馈导致的局部营养耗竭驱动。校准后的模型再现了包括抑制强度对初始营养浓度依赖性在内的关键观察。本工作确立了营养可用性与非致死性运动抑制作为同胞抑制的核心因素，为微生物空间动力学提供了可推广框架，对理解组织、土壤和工程微生物组中的细菌相互作用具有重要意义。",
+    "link": "https://royalsocietypublishing.org/rsif/article/23/245/20260513/484387/Sibling-inhibition-in-Pseudomonas-aeruginosa",
+    "summary_en": "Abstract The striking variety of macroscopic morphologies displayed by bacterial colonies depends on microscopic environmental and behavioural details in a manner that is currently not well understood. A surprising example is sibling inhibition, whereby isogenic bacterial colonies spreading in soft agar hydrogels tend to avoid each other and form sharp demarcation lines when growing nearby. Here, we investigate this effect with the bacterial pathogen Pseudomonas aeruginosa , by combining quantitative density measurements with a minimal biophysical model. Our results show that the phenomenon does not depend on gel compression, lethal inhibition or quorum sensing-dependent cell communication. Instead, colony separation is driven by localized nutrient depletion through a dynamic feedback between growth and motility. The model, which is calibrated using experimental data, captures key observations including the dependence of inhibition strength on the initial nutrient concentration. This work establishes nutrient availability and non-lethal motility inhibition as central factors underlying sibling inhibition, providing a generalizable framework for microbial spatial dynamics with implications for understanding bacterial interactions in tissues, soils and engineered microbiomes.",
+    "relevance_score": 5,
+    "inspiration": "该研究将种群空间格局（菌落分界）与资源竞争（局部营养耗竭）及运动反馈直接联系，为宏观生态学中空间自组织与竞争排斥提供了机制性范例；其定量密度测量与最小模型结合的方法可迁移至分析微生物群落或宏观生物空间格局数据。",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "id": "https://royalsocietypublishing.org/rsif/article/23/245/20260151/484379/Co-oscillations-of-vocal-membranes-and-ventricular",
+    "source_journal": "Journal of The Royal Society Interface Current Issue",
+    "title_en": "Co-oscillations of vocal membranes and ventricular folds as a novel way of vocalization in rhesus macaques ( Macaca mulatta )",
+    "title_zh": "猕猴声带膜与室襞的协同振荡：一种新颖的发声方式",
+    "summary_zh": "为探究室襞在猕猴发声中的功能，本研究结合物理模型与离体喉实验。物理模型显示，室襞可根据声带膜的内收程度与声带或声带膜同步振荡，锁定频率比分别为1:1（声带与室襞）和2:1（声带膜与室襞）。与仅声带或声带膜振动相比，协同振荡显著降低基频并提高发声效率。四个成年猕猴离体喉实验得到一致结果。数学模型进一步阐明，声带膜与室襞间2:1的频率比源于其固有频率之比。结论表明，声带膜与室襞可作为一对新颖的振荡元件参与动物发声。",
+    "link": "https://royalsocietypublishing.org/rsif/article/23/245/20260151/484379/Co-oscillations-of-vocal-membranes-and-ventricular",
+    "summary_en": "Abstract To explore a functional role of ventricular folds in the sound production of rhesus macaques Macaca mulatta , physical model and excised larynx experiments were carried out. The physical model showed that the ventricular folds can oscillate synchronously either with the vocal folds or with the vocal membranes depending upon the adduction level of the vocal membranes. The locking frequency ratio was 1 : 1 between the vocal folds and the ventricular folds and 2 : 1 between the vocal membranes and the ventricular folds. Compared to the cases in which only the vocal folds or the vocal membranes vibrate, co-oscillations with the ventricular folds significantly lowered the fundamental frequency and increased the vocal efficiency. Essentially the same results were obtained in the excised larynx experiments using four adult macaque larynges. A mathematical model further elucidated that the frequency ratio of 2 : 1 observed between the vocal membranes and the ventricular folds was owing to the ratio between their natural frequencies. It was concluded that the vocal membranes and the ventricular folds can function as a novel pair of oscillatory elements to contribute to animal vocalizations.",
+    "relevance_score": 5,
+    "inspiration": "该研究为理解非人灵长类发声行为提供了机制性证据，推进了动物行为学中发声产生与演化的研究；其离体实验与数学模型方法可迁移至其他物种发声行为分析，但核心贡献在于直接行为机制。",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "id": "https://royalsocietypublishing.org/rsif/article/23/245/20251010/484374/Predicting-an-unobserved-driver-of-regime-shifts",
+    "source_journal": "Journal of The Royal Society Interface Current Issue",
+    "title_en": "Predicting an unobserved driver of regime shifts in social-ecological systems with universal dynamic equations",
+    "title_zh": "用通用动态方程预测社会-生态系统中未观测到的 regime shift 驱动因子",
+    "summary_zh": "全球生态系统预计将因温度上升和其他气候及人为扰动而经历 regime shift。预测这些非线性生态系统动态有助于利益相关者做好准备。然而，当 regime shift 由未观测因素驱动时，预测变得困难。本文推进科学机器学习方法，特别是通用动态方程（UDEs），以识别驱动生态系统 regime shift 的未观测分岔参数的变化。我们使用一个物种种群动态模型的模拟数据来演示该方法，该种群经历未观测的捕捞或收获导致的损失，例如渔业中的非法捕鱼或禁猎区中未报告的偷猎。我们表明，UDEs 能准确识别缓慢增加的收获率（分岔参数）的变化，并预测 regime shift 何时发生。与其他预测方法相比，我们的 UDE 方法提供了相对准确的短期预测，并为生态系统利益相关者提供了一套新方法，以管理未来几十年可能发生的快速生态系统变化。",
+    "link": "https://royalsocietypublishing.org/rsif/article/23/245/20251010/484374/Predicting-an-unobserved-driver-of-regime-shifts",
+    "summary_en": "Abstract Ecosystems around the world are anticipated to undergo regime shifts as temperatures rise and other climatic and anthropogenic perturbations erode the resilience of present-day states. Forecasting these nonlinear ecosystem dynamics can help stakeholders better prepare. One major challenge though is that regime shifts can be difficult to predict when they are driven by unobserved factors. In this paper, we advance scientific machine learning methods, specifically universal dynamic equations (UDEs), to identify changes in an unobserved bifurcation parameter that is driving an ecosystem regime shift. We demonstrate this approach using simulated data created from a dynamic model of a species population experiencing loss owing to extraction or harvest that is unobserved. This could be, for example, illegal fishing from a fishery or unreported poaching in a game reserve. We show that UDEs can accurately identify changes in the slowly increasing harvest rate (the bifurcation parameter) and predict when a regime shift will occur. Compared to alternative forecasting methods, our UDE approach provides relatively accurate short-term predictions and provides a new set of methods for ecosystem stakeholders and to manage fast-paced ecosystem change likely to happen in the coming decades.",
+    "relevance_score": 5,
+    "inspiration": "该研究将通用动态方程（UDEs）与种群动态模型结合，直接从时间序列数据中识别未观测的分岔参数变化，为生态学中难以观测的驱动因子（如非法捕捞、偷猎）导致的 regime shift 预测提供了可落地的数据驱动方法。其迁移路径明确：输入为种群多度时间序列，输出为分岔参数变化与 regime shift 预警，可直接应用于渔业或保护区的实际监测数据。",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
+    "id": "https://royalsocietypublishing.org/rsif/article/23/245/20260471/484352/Rapid-prediction-of-locust-phase-state-using",
+    "source_journal": "Journal of The Royal Society Interface Current Issue",
+    "title_en": "Rapid prediction of locust phase state using resonance Raman spectroscopy and machine learning",
+    "title_zh": "利用共振拉曼光谱与机器学习快速预测蝗虫相态",
+    "summary_zh": "沙漠蝗的密度依赖性相多型性表现为群居型与散居型之间的转变，是蝗灾暴发的关键。现有相态评估方法依赖行为或形态指标，难以在野外快速应用。本文通过共振拉曼光谱分析血淋巴并结合机器学习，实现了对蝗虫相态的快速、微创分类。多变量分析对长期隔离（散居型）与群居饲养（群居型）个体的判别宏F1超过90%，且线性与非线性模型性能相当，表明相态相关的生化变异可通过较直接的光谱关系捕获；性别分类准确率仅约60%，证实这些光谱特征基本与性别无关。时间进程实验揭示了不对称的转变动态：隔离后光谱快速变化，而拥挤后响应延迟，表明行为相变与生化相变之间存在滞后。该研究确立了基于拉曼光谱的代谢谱分析作为快速相态评估平台的潜力，并为密度依赖性生理转变的时间动态提供了新见解。",
+    "link": "https://royalsocietypublishing.org/rsif/article/23/245/20260471/484352/Rapid-prediction-of-locust-phase-state-using",
+    "summary_en": "Abstract The expression of density-dependent phase polyphenism in the desert locust underlies swarm formation and presents a major challenge for early detection and control. Existing approaches for assessing phase state rely on behavioural assays or morphological traits that are either impractical in the field or lag behind rapid physiological change. Here, we show that resonance Raman spectroscopy of haemolymph, coupled with machine learning, enables rapid and minimally invasive classification of density-dependent phase state. Despite high visual similarity among spectra, multivariate analysis discriminated long-term isolated (solitarious phase) and crowd-reared (gregarious phase) individuals with more than 90% macro F1. Comparable performance between linear and nonlinear models indicates that phase-associated biochemical variation is captured through relatively direct spectral relationships, whereas poor classification of sex (approx. 60% accuracy) confirms that these signatures are largely sex-independent. Time-course experiments revealed asymmetric transition dynamics, with rapid spectral shifts following isolation in contrast with delayed responses to crowding, indicating a lag between behavioural and biochemical phase change. Together, these findings establish Raman-based metabolic profiling as a promising platform for rapid phase state assessment and provide new insight into the temporal dynamics of density-dependent physiological transformation.",
+    "relevance_score": 5,
+    "inspiration": "该研究将光谱信号与机器学习结合，为野外快速监测蝗虫相态提供了可落地的技术路径，可迁移至其他密度依赖性表型或行为状态的光谱识别；其揭示的行为-生化相变滞后现象，为理解群体暴发早期预警的时间窗口提供了新视角。",
+    "published": "Wed, 02 Dec 2026 00:00:00 GMT"
+  },
+  {
     "id": "https://royalsocietypublishing.org/rsif/article/23/244/20260478/484323/Putting-the-biology-into-biomimetics-using",
     "source_journal": "Journal of The Royal Society Interface Current Issue",
     "title_en": "Putting the biology into biomimetics: using theoretical morphology to identify optimal odonatan wing shapes for bioinspired drone design",
