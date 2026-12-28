@@ -1,5 +1,41 @@
 [
   {
+    "id": "https://journals.plos.org/ploscompbiol/feed/10.1371/journal.pcbi.1015016",
+    "source_journal": "PLOS Computational Biology",
+    "title_en": "Nonparametric Bayesian contextual control: Integrating automatisation and prior knowledge for stable adaptive behaviour",
+    "title_zh": "非参数贝叶斯情境控制：整合自动化与先验知识以实现稳定适应性行为",
+    "summary_zh": "人类在熟悉情境中能高效准确行动，在新情境中保持灵活。情境推断被认为是实现动态未知环境中灵活稳定行为的计算原理，但人类如何高效学习、部署和重用稳定情境任务表征仍不清楚。本文提出非参数贝叶斯情境控制（NP-BCC）模型，将非参数情境学习与基于重复的自动化和结构化先验知识部署两种认知机制整合。在难度递增的动态多臂老虎机任务中，模拟表明NP-BCC能获取并重用情境任务表征，自动化不仅提升任务表现，还稳定情境推断和结构学习，结构化先验知识加速新情境获取。研究讨论了其对适应性行为和情境学习计算理论的启示，并展望了包括物质使用障碍等情境依赖性行为失调的实证研究方向。",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015016",
+    "summary_en": "by Sia Hranova, Stefan J. Kiebel, Michael N. Smolka, Sarah Schwöbel Humans have a remarkable ability to act efficiently and accurately in familiar situations while remaining flexible in novel circumstances. Contextual inference has been proposed as a computational principle that can model how agents achieve flexible yet stable behaviour in dynamic and possibly unknown environments. However, it remains an open question how humans learn, deploy and reuse stable contextual task representations so efficiently. To address this question, we propose the nonparametric Bayesian Contextual Control (NP-BCC) model, which integrates nonparametric contextual learning with two well-established cognitive mechanisms: repetition-based automatisation and structured prior knowledge deployment. In psychology, related mechanisms are commonly described as habits and schemas, and have been linked to stable behaviour in familiar situations and rapid acquisition of novel tasks. Simulations in dynamic multi-armed bandit tasks of increasing difficulty illustrate how the NP-BCC can acquire and reuse contextual task representations, with the proposed mechanisms operating in the intended, functionally meaningful manner. Specifically, we show via simulations that automatisation not only enhances task performance but also stabilizes contextual inference and structure learning, while structured prior knowledge accelerates the acquisition of novel contexts. We discuss the implications of our findings for computational accounts of adaptive behaviour and contextual learning, and outline directions for future empirical work, including investigations of context-dependent behavioural dysregulation relevant to conditions such as substance use disorders.",
+    "relevance_score": 4,
+    "inspiration": "该模型可直接用于分析动物在变化环境中的情境依赖决策与习惯形成，例如将多臂老虎机范式迁移至觅食行为实验，检验自动化与先验知识对行为稳定性和灵活性的影响；其非参数情境学习框架也可为行为轨迹数据中的状态切换检测提供计算工具。",
+    "published": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "https://journals.plos.org/ploscompbiol/feed/10.1371/journal.pcbi.1015004",
+    "source_journal": "PLOS Computational Biology",
+    "title_en": "Ten quick tips for improving predictions from lake water quality models",
+    "title_zh": "改进湖泊水质模型预测的十条快速建议",
+    "summary_zh": "本文由Mohammad Hassan Ranjbar等人撰写，针对湖泊水质模型预测中常见的偏差与不确定性，提出了十条实用建议，涵盖数据质量、模型结构选择、参数校准、验证策略及不确定性量化等方面，旨在提升模型预测的可靠性与可操作性。",
+    "link": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015004",
+    "summary_en": "by Mohammad Hassan Ranjbar, Songyan Yu, Melanie E. Roberts, Liliana Pagliero, Man Xiao, David P. Hamilton",
+    "relevance_score": 4,
+    "inspiration": "该文提出的模型校准、验证与不确定性量化流程可直接迁移至物种分布模型和种群动态预测中，提升生态预测的稳健性；其关于数据同化与多源数据融合的建议，为整合遥感、现场监测与公民科学数据提供了可操作路径。",
+    "published": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "https://royalsocietypublishing.org/rsif/article/23/245/20260578/484652/Multi-scale-surface-structures-enhance-pheromone",
+    "source_journal": "Journal of The Royal Society Interface Current Issue",
+    "title_en": "Multi-scale surface structures enhance pheromone emission by moths",
+    "title_zh": "多尺度表面结构增强蛾类信息素释放",
+    "summary_zh": "昆虫间的化学通讯对其生存及整个生态系统至关重要。性信息素虽排放速率有限，却可在数百米外被感知，但其具体释放机制尚不清楚。本研究结合高分辨率二维与三维（冷冻）成像技术，对家蚕蛾进行研究，量化了其腺体表面负责信息素排泄的纳米通道网络。研究发现，与这些纳米通道相连的百万个表面刺突能够固定数至数十阿升的尖峰状信息素液滴，有效最大化暴露于大气的表面积。通过解析与数值建模，我们提出所有刺突的协同释放可在腺体周围形成富含信息素的扩散层，大气中无处不在的气溶胶可高效捕获信息素并将其长距离输送。",
+    "link": "https://royalsocietypublishing.org/rsif/article/23/245/20260578/484652/Multi-scale-surface-structures-enhance-pheromone",
+    "summary_en": "Abstract Chemical communication between insects is essential for their survival and, as a consequence, for whole ecosystems. Sex pheromones may be sensed over hundreds of metres despite the limited emission rate, but the detailed mechanism of emission remains unknown. By a combination of high-resolution two- and three-dimensional (cryo)-imaging, we study the silk moth and quantify the nanochannel network in the surface of its gland responsible for pheromone excretion. We show that a million surface spines connected to these nanochannels are able to pin cusp-shaped pheromone droplets of several to tens of attolitres each that effectively maximize the surface exposed to the atmosphere. Using analytical and numerical modelling, we propose that the combined emission by all spines results in the formation of a pheromone-rich diffuse layer around the gland, where aerosols omnipresent in the atmosphere could efficiently capture and transport pheromone over large distances.",
+    "relevance_score": 5,
+    "inspiration": "该研究为理解昆虫信息素释放的物理机制提供了定量框架，可启发对宏观尺度化学通讯效率与扩散距离的建模；其多尺度表面结构分析思路可迁移至其他生物表面功能形态与信号释放效率的跨尺度研究。",
+    "published": "Wed, 23 Dec 2026 00:00:00 GMT"
+  },
+  {
     "id": "https://journals.plos.org/ploscompbiol/feed/10.1371/journal.pcbi.1015013",
     "source_journal": "PLOS Computational Biology",
     "title_en": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
